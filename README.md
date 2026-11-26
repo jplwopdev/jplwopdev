@@ -55,16 +55,18 @@ Currently, I work in the **Data and Business Intelligence** area, working with *
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=postgresql,mysql,python,git,github,notion&perline=7)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=postgresql,mysql,python,gcp,git,github,notion,vscode,docker,arch,linux,windows&perline=6)](https://skillicons.dev)
 
 </div>
 
-| Layer | Technologies |
+| Category | Technologies |
 |:--|:--|
-| **Data & Database** | SQL · PostgreSQL · MySQL |
-| **ETL / ELT** | Python · Apache Hop |
-| **Business Intelligence** | Power BI · DAX · Data modeling |
-| **Support Tools** | Git · GitHub · Notion |
+| **Data & Databases** | SQL · PostgreSQL · MySQL |
+| **Data Engineering** | Python · Apache Hop · Apache Airflow · ETL/ELT |
+| **Business Intelligence** | Power BI · DAX · Data Modeling |
+| **Cloud** | Google Cloud Platform (GCP) |
+| **Tools & Collaboration** | Git · GitHub · Notion · VS Code · Docker |
+| **Operating Systems** | Windows · Linux |
 
 ## 📕 Education
 
